@@ -14,7 +14,7 @@ Check you copied the whole key (it starts with `sk-`) and that your OpenAI accou
 Shots carry on in the background and can take a minute or two. If one fails, open the item and try again.
 
 **How do I delete my data?**
-Me → Settings → Delete everything removes your clothes, outfits, photos and key from your iPhone. Deleting the app does the same.
+Me → Settings → Delete everything removes your clothes, outfits, photos and key from your iPhone. Do this before deleting the app, because iOS can keep your key.
 
 **Privacy**
 See the [privacy policy](./).
